@@ -13,20 +13,20 @@ categories = ["database-implementations"]
 rust-version = "1.91.0"
 
 [workspace.dependencies]
-lance = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e", default-features = false }
-lance-core = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-datagen = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-file = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-io = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e", default-features = false }
-lance-index = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-linalg = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-namespace = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-namespace-impls = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e", default-features = false }
-lance-table = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-testing = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-datafusion = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-encoding = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
-lance-arrow = { git = "https://github.com/anonx3247/lance.git", rev = "d7bbc7ad0abc5ac6ca6a5f4bee43aa872afe245e" }
+lance = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9", default-features = false }
+lance-core = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-datagen = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-file = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-io = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9", default-features = false }
+lance-index = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-linalg = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-namespace = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-namespace-impls = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9", default-features = false }
+lance-table = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-testing = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-datafusion = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-encoding = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
+lance-arrow = { git = "https://github.com/anonx3247/lance.git", rev = "82b00c1d1988564e077ce3578ab6d8f908a80eb9" }
 ahash = "0.8"
 # Note that this one does not include pyarrow
 arrow = { version = "58.0.0", optional = false }
